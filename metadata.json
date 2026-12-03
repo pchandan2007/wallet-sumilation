@@ -1,0 +1,6 @@
+{
+  "name": "FinPocket",
+  "description": "Simulated personal digital wallet with atomic wallet-to-wallet transfers, spending insights, biometric security, and interactive financial literacy lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

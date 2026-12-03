@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">FinPocket</string>
+    <string name="splash_tagline">Smart Wallet &amp; Money Lab</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_add_money">Add</string>
+    <string name="action_send_money">Send</string>
+    <string name="action_insights">Insights</string>
+    <string name="action_learn">Learn</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="register_title">Create Wallet</string>
+    <string name="biometric_prompt_title">Unlock FinPocket</string>
+    <string name="biometric_prompt_subtitle">Verify your identity with biometrics</string>
+    <string name="biometric_prompt_negative">Use PIN instead</string>
+    <string name="simulated_badge">Sandbox Simulation</string>
+</resources>
